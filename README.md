@@ -27,4 +27,6 @@ Settings > Apps > Installed apps > **Streamlabs Helper** > Uninstall. Its data a
 
 ## Support
 
+[Setup guide](SETUP.md)
+
 https://qaemdev.com
