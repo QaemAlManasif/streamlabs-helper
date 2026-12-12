@@ -27,6 +27,8 @@ Settings > Apps > Installed apps > **Streamlabs Helper** > Uninstall. Its data a
 
 ## Support
 
-[Setup guide](SETUP.md)
+- **Setup guide:** [qaemdev.com/guides/labify-setup](https://qaemdev.com/guides/labify-setup)
+- **Product page:** [qaemdev.com/products/labify](https://qaemdev.com/products/labify)
+- **Help:** [qaemdev.com/support](https://qaemdev.com/support)
 
-https://qaemdev.com
+A copy of the setup guide is also in [SETUP.md](SETUP.md).

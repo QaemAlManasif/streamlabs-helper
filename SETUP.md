@@ -1,5 +1,7 @@
 # Set up Labify with the Streamlabs Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/labify-setup](https://qaemdev.com/guides/labify-setup)**.
+
 Labify puts Streamlabs Desktop on your XENEON EDGE: your scenes at a tap, the audio mixer, buttons for going live, recording and the replay buffer, your stream's health, and a live preview of your stream. With the Streamlabs Helper, a free app for your PC, Labify connects to Streamlabs with no token to copy and nothing to turn on in Streamlabs. The helper can also open Streamlabs for you, and it adds the live preview.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
